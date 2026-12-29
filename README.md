@@ -11,3 +11,5 @@
 | [random-number](./random-number) | 2. Docker Images & Containers | 31 | Консольна програма на Python з інтерактивним введенням |
 | [assignment](./assignment) | 2. Docker Images & Containers | Assignment після уроку 36 | Самостійна контейнеризація двох застосунків: вебсервера на Node.js і програми на Python |
 | [feedback-app](./feedback-app) | 3. Managing Data & Working with Volumes | 44–63 | Застосунок для відгуків на Node.js: томи, bind mounts, змінні середовища |
+| [favorites-app](./favorites-app) | 4. Networking: (Cross-)Container Communication | 67–74 | API на Node.js та база MongoDB в окремих контейнерах, з'єднаних мережею Docker |
+| [goals-fullstack](./goals-fullstack) | 5. Building Multi-Container Applications | 80–88 | Список цілей із трьох контейнерів: MongoDB, API на Node.js і фронтенд на React |
