@@ -4,20 +4,10 @@
 
 Звіт: https://a-fedorenko.github.io/web-infrastructure/
 
-| Папка | Розділ курсу |
-|---|---|
-| [Розділ 1](./section_01) | Getting Started |
-| [Розділ 2](./section_02) | Docker Images & Containers |
-| [Розділ 3](./section_03) | Managing Data & Working with Volumes |
-| [Розділ 4](./section_04) | Networking: (Cross-)Container Communication |
-| [Розділ 5](./section_05) | Building Multi-Container Applications |
-| [Розділ 6](./section_06) | Docker Compose |
-| [Розділ 7](./section_07) | Utility Containers |
-| [Розділ 8](./section_08) | Laravel & PHP Dockerized Project |
-| [Розділ 9](./section_09) | Deploying Docker Containers |
-| [Розділ 10](./section_10) | Docker & Containers - A Summary |
-| [Розділ 11](./section_11) | Getting Started with Kubernetes |
-| [Розділ 12](./section_12) | Kubernetes in Action |
-| [Розділ 13](./section_13) | Managing Data & Volumes with Kubernetes |
-| [Розділ 14](./section_14) | Kubernetes Networking |
-| [Розділ 15](./section_15) | Kubernetes - Deployment |
+| Проєкт | Розділ курсу | Уроки | Опис |
+|---|---|---|---|
+| [first-app](./first-app) | 1. Getting Started | 13 | Перший застосунок на Node.js у контейнері |
+| [goals-app](./goals-app) | 2. Docker Images & Containers | 20–25 | Вебзастосунок на Node.js із власним Dockerfile |
+| [random-number](./random-number) | 2. Docker Images & Containers | 31 | Консольна програма на Python з інтерактивним введенням |
+| [assignment](./assignment) | 2. Docker Images & Containers | Assignment після уроку 36 | Самостійна контейнеризація двох застосунків: вебсервера на Node.js і програми на Python |
+| [feedback-app](./feedback-app) | 3. Managing Data & Working with Volumes | 44–63 | Застосунок для відгуків на Node.js: томи, bind mounts, змінні середовища |
